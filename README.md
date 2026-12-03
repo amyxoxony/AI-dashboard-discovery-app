@@ -50,3 +50,5 @@ Edit `data/dashboards.csv`. It must have exactly these columns:
 `dashboard_name, description, department, metrics, keywords, url, owner`
 
 Quote any CSV field that contains commas. The search module validates the header, each row's field count, required values, and absolute HTTP(S) links. Invalid catalog data appears in the UI as a useful catalog error.
+
+## Test by amy
