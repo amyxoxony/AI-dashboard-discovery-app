@@ -1,0 +1,36 @@
+[
+  {
+    "label": "direct regional revenue match",
+    "query": "Where can I see revenue by region?",
+    "expected_dashboard_names": ["Regional Sales Dashboard"],
+    "expected_reason_contains": "revenue"
+  },
+  {
+    "label": "paraphrase using sales income and territory",
+    "query": "How much sales income does each territory make?",
+    "expected_dashboard_names": ["Regional Sales Dashboard"],
+    "expected_reason_contains": "territory"
+  },
+  {
+    "label": "marketing campaign question",
+    "query": "Which dashboard tracks marketing campaign results?",
+    "expected_dashboard_names": ["Marketing Campaign Insights"]
+  },
+  {
+    "label": "blank query",
+    "query": "   ",
+    "expected_dashboard_names": [],
+    "expected_empty": true
+  },
+  {
+    "label": "off-topic geography question",
+    "query": "What is the tallest mountain?",
+    "expected_dashboard_names": [],
+    "expected_empty": true
+  },
+  {
+    "label": "data pipeline freshness question",
+    "query": "Which dashboard shows pipeline failures and data freshness?",
+    "expected_dashboard_names": ["Data Pipeline Reliability"]
+  }
+]
